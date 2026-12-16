@@ -2,25 +2,25 @@ class Webclaw < Formula
   desc "The fastest web scraper for AI agents. 67% fewer tokens. Sub-ms extraction."
   homepage "https://webclaw.io"
   license "AGPL-3.0-only"
-  version "0.7.10"
+  version "0.7.11"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/0xMassi/webclaw/releases/download/v0.7.10/webclaw-v0.7.10-aarch64-apple-darwin.tar.gz"
-      sha256 "742ba823be2629471531cb4cb4101b183c2e32262d60d06a7aea5b55383b4e04"
+      url "https://github.com/0xMassi/webclaw/releases/download/v0.7.11/webclaw-v0.7.11-aarch64-apple-darwin.tar.gz"
+      sha256 "4029dff1ebe3bddb5415d0c6c85b3c461dfeb4458e5483ca29c05e3a6d68e9c6"
     else
-      url "https://github.com/0xMassi/webclaw/releases/download/v0.7.10/webclaw-v0.7.10-x86_64-apple-darwin.tar.gz"
-      sha256 "40b15bfaf4cb1443669af94ee8d881be4eee76dd66d5bc954ba1d24836c14171"
+      url "https://github.com/0xMassi/webclaw/releases/download/v0.7.11/webclaw-v0.7.11-x86_64-apple-darwin.tar.gz"
+      sha256 "3493235cc579b7fd2d79d6acc725ec6cf8644053b2c888a468de6cf89eae20aa"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/0xMassi/webclaw/releases/download/v0.7.10/webclaw-v0.7.10-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "74ed2d218e4179b8b9ae38992e312208c7533b3b5bcc17d183c236ec91fe9b61"
+      url "https://github.com/0xMassi/webclaw/releases/download/v0.7.11/webclaw-v0.7.11-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "74794077a30358731008ed23171218d8d9322f51c76c0a43d38da4d488baabbd"
     else
-      url "https://github.com/0xMassi/webclaw/releases/download/v0.7.10/webclaw-v0.7.10-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "6223829e0f02b5a7fcb8c0c07aaf994d59660dca1a5c99ee9dce24e903ed58fa"
+      url "https://github.com/0xMassi/webclaw/releases/download/v0.7.11/webclaw-v0.7.11-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "12a1ab424baa1255f9692bd7610f4615e7d671143191402d6d9f06c21a0a52be"
     end
   end
 
